@@ -1,9 +1,9 @@
 {
   "game": "pinball-forge",
-  "version": "3.0.0",
-  "versionCode": 36,
-  "apk": "pinball-forge-3.0.0.apk",
-  "sha256": "2d9d81a9ec3148b473fd5d0ba870791afab1b7fda13e430162fd05efd8a465a3",
-  "sizeBytes": 33011782,
-  "notes": "v3.0.0 - Major upgrade: 120Hz physics with live catches and flipper stroke model, FORGE letters wizard mode, Ember/Orbit rush modes, end-of-ball bonus tally, high scores with initials, 12 achievements, drop-target bank, lamp system with attract mode, Orbitron typography, HDR bloom, chrome ball, procedural music bed, asset diet (9.1MB -> 844KB art)."
+  "version": "3.2.0",
+  "versionCode": 37,
+  "apk": "pinball-forge-3.2.0.apk",
+  "sha256": "a5999d933cfb13347447e45c35fc184d33506c4815f98e1f0d0ba7e76228b268",
+  "sizeBytes": 32883708,
+  "notes": "v3.2.0 - Positional stereo SFX + dedicated sounds for spinner/drop/orbit/ramp/mystery/FORGE letters/wizard/kickback/bonus/rush; Music + SFX volume buses with per-hit variation and adaptive music intensity during multiball/wizard. New settings: Music/SFX volume, Glow toggle, Flash-reduction (photosensitivity), Haptic toggle. Multiball SUPER JACKPOT ladder: jackpots light the star, collecting it pays big + add-a-ball + ball save. Attract-mode light show (chase/wave/sparkle/breathe) and a multiball start ceremony. Version metadata reconciled."
 }
