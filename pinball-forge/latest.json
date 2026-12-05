@@ -1,9 +1,9 @@
 {
   "game": "pinball-forge",
-  "version": "3.2.0",
-  "versionCode": 37,
-  "apk": "pinball-forge-3.2.0.apk",
-  "sha256": "a5999d933cfb13347447e45c35fc184d33506c4815f98e1f0d0ba7e76228b268",
-  "sizeBytes": 32883708,
-  "notes": "v3.2.0 - Positional stereo SFX + dedicated sounds for spinner/drop/orbit/ramp/mystery/FORGE letters/wizard/kickback/bonus/rush; Music + SFX volume buses with per-hit variation and adaptive music intensity during multiball/wizard. New settings: Music/SFX volume, Glow toggle, Flash-reduction (photosensitivity), Haptic toggle. Multiball SUPER JACKPOT ladder: jackpots light the star, collecting it pays big + add-a-ball + ball save. Attract-mode light show (chase/wave/sparkle/breathe) and a multiball start ceremony. Version metadata reconciled."
+  "version": "3.4.0",
+  "versionCode": 39,
+  "apk": "pinball-forge-3.4.0.apk",
+  "sha256": "354fc3c13c42aeb4a0b7480dca5b62d71519cec0466d388752da23f3c942f87e",
+  "sizeBytes": 35510326,
+  "notes": "v3.4.0 - Four new stages: Volt, Ruby, Toxic and Abyss, each with its own table art and palette. A stage picker: the stage button in the game and the new one in the main menu open all twelve stages. Stage keys 1 to 9, 0, - and = jump straight to a stage."
 }
