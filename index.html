@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07070d">
+<title>Maximo Apps — Browser Games</title>
+<meta name="description" content="A small arcade of browser games by Maximo. Pick one and play — no install needed.">
+<style>
+  :root{
+    color-scheme: dark;
+    --bg:#07070d;
+    --panel:#111119;
+    --panel-2:#15151f;
+    --line:#262634;
+    --text:#f5f5f8;
+    --muted:#9a9aab;
+    --accent:#a78bfa;
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    min-height:100vh;
+    background:
+      radial-gradient(900px 500px at 12% -8%, rgba(139,92,246,.20), transparent 60%),
+      radial-gradient(700px 420px at 92% 4%, rgba(34,211,238,.10), transparent 60%),
+      var(--bg);
+    color:var(--text);
+    font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  .wrap{width:min(1120px, calc(100% - 40px)); margin-inline:auto}
+  header{padding:clamp(56px,9vw,104px) 0 32px}
+  .eyebrow{
+    display:flex; align-items:center; gap:10px;
+    color:var(--accent); font-size:12px; font-weight:700;
+    letter-spacing:.18em; text-transform:uppercase;
+  }
+  .eyebrow::before{content:""; width:22px; height:1px; background:var(--accent); opacity:.8}
+  h1{
+    margin:18px 0 16px;
+    max-width:12ch;
+    font-size:clamp(40px,7.6vw,78px);
+    line-height:.98;
+    letter-spacing:-.045em;
+    font-weight:650;
+  }
+  h1 span{
+    background:linear-gradient(100deg,#fff 10%,#c4b5fd 55%,#67e8f9 100%);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .lede{max-width:56ch; margin:0; color:var(--muted); font-size:clamp(15px,1.7vw,18px); line-height:1.65}
+  .meta{display:flex; flex-wrap:wrap; gap:8px; margin-top:26px}
+  .meta span{
+    border:1px solid var(--line); background:rgba(17,17,25,.7);
+    color:#c9c9d4; border-radius:999px; padding:7px 12px;
+    font-size:12px; letter-spacing:.02em;
+  }
+  .toolbar{
+    display:flex; align-items:center; gap:14px;
+    margin:8px 0 18px; padding-top:22px; border-top:1px solid var(--line);
+  }
+  .toolbar input{
+    flex:1; min-width:0;
+    background:var(--panel); color:var(--text);
+    border:1px solid var(--line); border-radius:12px;
+    padding:13px 15px; font:inherit; font-size:15px;
+    outline:none; transition:border-color .18s ease, box-shadow .18s ease;
+  }
+  .toolbar input::placeholder{color:#757586}
+  .toolbar input:focus{border-color:#6d5bd0; box-shadow:0 0 0 4px rgba(139,92,246,.12)}
+  #count{color:var(--muted); font-size:12px; white-space:nowrap; font-variant-numeric:tabular-nums}
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill, minmax(235px, 1fr));
+    gap:14px;
+    padding-bottom:48px;
+  }
+  .card{
+    position:relative;
+    display:flex; align-items:center; gap:14px;
+    min-height:112px;
+    padding:18px;
+    background:linear-gradient(180deg, var(--panel-2), var(--panel));
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    text-decoration:none;
+    transition:transform .18s ease, border-color .18s ease, background .18s ease;
+  }
+  .card:hover{
+    transform:translateY(-3px);
+    border-color:#4b456b;
+    background:linear-gradient(180deg,#1a1a27,#12121b);
+  }
+  .card:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
+  .card[hidden]{display:none}
+  .tile{
+    flex:0 0 auto;
+    width:52px; height:52px; border-radius:15px;
+    display:grid; place-items:center;
+    background:linear-gradient(145deg, var(--a), var(--b));
+    color:#0b0b12;
+    font-size:15px; font-weight:800; letter-spacing:-.03em;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.32);
+  }
+  .body{min-width:0; padding-right:18px}
+  .body h2{margin:0 0 4px; font-size:15px; line-height:1.25; letter-spacing:-.01em; font-weight:650}
+  .body p{margin:0; color:var(--muted); font-size:12.5px; line-height:1.45}
+  .arrow{
+    position:absolute; right:16px; top:50%; transform:translateY(-50%);
+    color:#6f6f83; font-size:15px; transition:color .18s ease, transform .18s ease;
+  }
+  .card:hover .arrow{color:var(--accent); transform:translateY(-50%) translate(2px,-2px)}
+  .empty{color:var(--muted); padding:8px 0 56px; font-size:14px}
+  footer{
+    display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between;
+    gap:14px 24px; padding:24px 0 42px; border-top:1px solid var(--line);
+    color:#777789; font-size:12px;
+  }
+  footer nav{display:flex; gap:18px}
+  footer a{text-decoration:none; color:#a8a8ba}
+  footer a:hover{color:var(--text)}
+  @media (max-width:520px){
+    .wrap{width:calc(100% - 28px)}
+    .grid{grid-template-columns:1fr 1fr; gap:10px}
+    .card{min-height:104px; padding:14px; gap:11px}
+    .tile{width:44px; height:44px; border-radius:13px; font-size:13px}
+    .body{padding-right:12px}
+    .body h2{font-size:13.5px}
+    .body p{font-size:11.5px}
+    .arrow{right:12px; font-size:13px}
+    .toolbar{align-items:stretch; flex-direction:column}
+    #count{padding-left:2px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{scroll-behavior:auto !important; transition:none !important}
+  }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="eyebrow">Maximo Apps</div>
+  <h1>Browser games,<br><span>ready to play.</span></h1>
+  <p class="lede">A small arcade of experiments from the Maximo workshop. Pick a game and play in your browser — no install, no account.</p>
+  <div class="meta"><span id="meta-count">17 games</span><span>No install</span><span>Updated Dec 2026</span></div>
+</header>
+
+<main class="wrap">
+  <div class="toolbar">
+    <input id="q" type="search" placeholder="Find a game…" aria-label="Find a game" autocomplete="off">
+    <span id="count" aria-live="polite">17 games</span>
+  </div>
+
+  <section class="grid" id="grid" aria-label="Games">
+    <a class="card" data-name="chess sprint" href="./chess-sprint/"><div class="tile" style="--a:#c4b5fd;--b:#6d5bd0">CS</div><div class="body"><h2>Chess Sprint</h2><p>A quick-fire chess run.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="card" data-name="deck paws" href="./deck-paws/"><div class="tile" style="--a:#ffd39b;--b:#e07a2f">DP</div><div class="body"><h2>Deck Paws</h2><p>Cards, cats, and combos.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="card" data-name="draw bridge hero" href="./draw-bridge-hero/"><div class="tile" style="--a:#8be9f0;--b:#1b7fa8">DB</div><div class="body"><h2>Draw Bridge Hero</h2><p>Draw the route. Beat the gap.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="card" data-name="ghost neighbors" href="./ghost-neighbors/"><div class="tile" style="--a:#b7c0ff;--b:#4655a8">GN</div><div class="body"><h2>Ghost Neighbors</h2><p>A quiet street with noisy secrets.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="card" data-name="hook chill" href="./hook-chill/"><div class="tile" style="--a:#ffb3c9;--b:#c44569">HC</div><div class="body"><h2>Hook Chill</h2><p>Swing, hook, and unwind.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="card" data-name="kartopia gp" href="./kartopia-gp/"><div class="tile" style="--a:#ffe08a;--b:#d98a00">KG</div><div class="body"><h2>Kartopia GP</h2><p>Arcade kart racing.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="card" data-name="merge motel" href="./merge-motel/"><div class="tile" style="--a:#b9f0b4;--b:#4d9a56">MM</div><div class="body"><h2>Merge Motel</h2><p>Merge your way to a full house.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="card" data-name="micro golf" href="./micro-golf/"><div class="tile" style="--a:#9af0d6;--b:#2f917c">MG</div><div class="body"><h2>Micro Golf</h2><p>Tiny courses. Precise putts.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="card" data-name="mila yomit" href="./mila-yomit/"><div class="tile" style="--a:#f7ccff;--b:#a34fc4">MY</div><div class="body"><h2>Mila Yomit</h2><p>A daily word game in Hebrew.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="card" data-name="night shift" href="./night-shift/"><div class="tile" style="--a:#aab6ff;--b:#303e93">NS</div><div class="body"><h2>Night Shift</h2><p>Survive the dark hours.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="card" data-name="orbit dash" href="./orbit-dash/"><div class="tile" style="--a:#8cf3ff;--b:#0e7895">OD</div><div class="body"><h2>Orbit Dash</h2><p>Run the ring at full speed.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="card" data-name="pinball forge" href="./pinball-forge/"><div class="tile" style="--a:#ffc2e0;--b:#be185d">PF</div><div class="body"><h2>Pinball Forge</h2><p>Forge the table. Chase the score.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="card" data-name="rim circuit" href="./rim-circuit/"><div class="tile" style="--a:#ffb3b3;--b:#b91c1c">RC</div><div class="body"><h2>Rim Circuit</h2><p>A neon circuit racer.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="card" data-name="skyport snack" href="./skyport-snack/"><div class="tile" style="--a:#ffe08a;--b:#b45309">SS</div><div class="body"><h2>Skyport Snack</h2><p>Snack-run chaos at the terminal.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="card" data-name="sunleaf sprint" href="./sunleaf-sprint/"><div class="tile" style="--a:#d6f99a;--b:#4d7c0f">SL</div><div class="body"><h2>Sunleaf Sprint</h2><p>A sunny side-scrolling sprint.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="card" data-name="swarm survivor" href="./swarm-survivor/"><div class="tile" style="--a:#d6c8ff;--b:#6d28d9">SW</div><div class="body"><h2>Swarm Survivor</h2><p>Hold the line against the swarm.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="card" data-name="volt link" href="./volt-link/"><div class="tile" style="--a:#93efff;--b:#2563eb">VL</div><div class="body"><h2>Volt Link</h2><p>Connect the current.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+  </section>
+  <p class="empty" id="empty" hidden>No game matches that.</p>
+</main>
+
+<footer class="wrap">
+  <span>Maximo Apps · catalog v1.0.0</span>
+  <nav aria-label="Maximo links">
+    <a href="https://dashboards-panel.maximo-seo.ai/">Dashboards</a>
+    <a href="https://maximo-seo.ai/">maximo-seo.ai</a>
+  </nav>
+</footer>
+
+<script>
+  (() => {
+    const q = document.getElementById('q');
+    const cards = Array.from(document.querySelectorAll('.card'));
+    const count = document.getElementById('count');
+    const empty = document.getElementById('empty');
+    const update = () => {
+      const term = q.value.trim().toLowerCase();
+      let shown = 0;
+      for (const card of cards) {
+        const match = !term || card.dataset.name.includes(term);
+        card.hidden = !match;
+        if (match) shown += 1;
+      }
+      count.textContent = shown + (shown === 1 ? ' game' : ' games');
+      empty.hidden = shown !== 0;
+    };
+    q.addEventListener('input', update);
+  })();
+</script>
+</body>
+</html>
