@@ -3,7 +3,7 @@
   "version": "1.2.0",
   "versionCode": 6,
   "apk": "micro-golf-1.2.0.apk",
-  "sha256": "c9328f0cde66af11a32f6ea5c433bafe8ce64a06fe7186a54f393fa7bdaa919c",
-  "sizeBytes": 26633206,
+  "sha256": "f178b4dfb24df4d03429231d413251dd27bbdb8aeb214bd503aecce112ad2024",
+  "sizeBytes": 26608001,
   "notes": "1.2.0 - sand bunkers, stop-point aim ghost + power meter, hole-select menu, graphics pass, music loop, new icon."
 }
