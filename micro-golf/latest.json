@@ -1,9 +1,9 @@
 {
   "game": "micro-golf",
-  "version": "1.1.1",
-  "versionCode": 5,
-  "apk": "micro-golf-1.1.1.apk",
-  "sha256": "4f9366eb0014a1b626ae862840acb8ae2da9dbe75a02059eff0c8ddecff0779d",
-  "sizeBytes": 26505841,
-  "notes": "1.1.1 - hotfix: touch aiming fixed on phones/tablets (drag anywhere now registers). Everything else from 1.1.0 stays."
+  "version": "1.2.0",
+  "versionCode": 6,
+  "apk": "micro-golf-1.2.0.apk",
+  "sha256": "c9328f0cde66af11a32f6ea5c433bafe8ce64a06fe7186a54f393fa7bdaa919c",
+  "sizeBytes": 26633206,
+  "notes": "1.2.0 - sand bunkers, stop-point aim ghost + power meter, hole-select menu, graphics pass, music loop, new icon."
 }
