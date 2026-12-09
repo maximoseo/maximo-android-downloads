@@ -1,0 +1,9 @@
+{
+  "game": "micro-golf",
+  "version": "1.1.0",
+  "versionCode": 4,
+  "apk": "micro-golf-1.1.0.apk",
+  "sha256": "99375ca223d77958b52f76cdeddccf8c4a8086b72b546ddc696a2c12083ea250",
+  "sizeBytes": 26505841,
+  "notes": "1.1.0 - bank-shot opening holes, 2-bounce preview, stars and best scores, 2-player duel, in-app updates."
+}
