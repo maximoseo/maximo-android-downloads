@@ -1,0 +1,14 @@
+{
+  "versionName": "1.5.0",
+  "versionCode": 7,
+  "packageName": "com.maximoarcade.orbitdash",
+  "signerSha256": "03d7e0a8600256ee9c1f50b2363af2a2cbfc1b44a2330773ba315c6b4f2eec0c",
+  "notes": "Preview your next turn and check for updates from the title and pause screens.",
+  "game": "orbit-dash",
+  "version": "1.5.0",
+  "apk": "orbit-dash-1.5.0.apk",
+  "apkUrl": "https://apk-download.maximo-seo.ai/orbit-dash/orbit-dash-1.5.0.apk",
+  "size": 27034102,
+  "sizeBytes": 27034102,
+  "sha256": "3e092ea7550b41c7c8bde6565bd1b17907e3a8dc38fa9dca6b55a00aeeca570a"
+}

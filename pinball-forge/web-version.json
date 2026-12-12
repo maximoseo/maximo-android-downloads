@@ -1,0 +1,14 @@
+{
+  "versionName": "3.5.0",
+  "versionCode": 40,
+  "packageName": "com.maximoarcade.pinballforge",
+  "signerSha256": "03d7e0a8600256ee9c1f50b2363af2a2cbfc1b44a2330773ba315c6b4f2eec0c",
+  "notes": "Improved flipper feedback and safer launch controls when switching apps.",
+  "game": "pinball-forge",
+  "version": "3.5.0",
+  "apk": "pinball-forge-3.5.0.apk",
+  "apkUrl": "https://maximoseo.github.io/maximo-android-downloads/pinball-forge/pinball-forge-3.5.0.apk",
+  "size": 35517104,
+  "sizeBytes": 35517104,
+  "sha256": "0f6d13e78c085aad07a564a676b24e3e029237f4366cb31d0bf297ecd0aeae9e"
+}

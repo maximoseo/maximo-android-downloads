@@ -1,0 +1,14 @@
+{
+  "versionName": "1.5.0",
+  "versionCode": 7,
+  "packageName": "com.maximoarcade.voltlink",
+  "signerSha256": "03d7e0a8600256ee9c1f50b2363af2a2cbfc1b44a2330773ba315c6b4f2eec0c",
+  "notes": "Faster circuit feedback, smoother undo and an update check in the pause screen.",
+  "game": "volt-link",
+  "version": "1.5.0",
+  "apk": "volt-link-1.5.0.apk",
+  "apkUrl": "https://apk-download.maximo-seo.ai/volt-link/volt-link-1.5.0.apk",
+  "size": 26903647,
+  "sizeBytes": 26903647,
+  "sha256": "5a73c9d9856685e7903bb87c0688156778710d22e7b94d012554a2172ce34afc"
+}
