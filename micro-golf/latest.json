@@ -1,14 +1,14 @@
 {
-  "versionName": "1.6.0",
-  "versionCode": 12,
+  "versionName": "1.7.0",
+  "versionCode": 13,
   "packageName": "com.maximoarcade.microgolf",
   "signerSha256": "58620fc9c98817dc9fcb3d8ee3ed2a175971e77e6fc59ccac02f96e719290f3d",
-  "notes": "Improved aim feedback, a smoother ball trail and a more responsive soundtrack.",
+  "notes": "Brass bumpers, turbo strips, sloped greens & sliding gates, on-HUD Soft Putter & Retry controls, redesigned Clubhouse menu & 3D beveled table graphics.",
   "game": "micro-golf",
-  "version": "1.6.0",
-  "apk": "micro-golf-1.6.0.apk",
-  "apkUrl": "https://maximoseo.github.io/maximo-android-downloads/micro-golf/micro-golf-1.6.0.apk",
-  "size": 26612097,
-  "sizeBytes": 26612097,
-  "sha256": "86f44de39bfa298b28878e955bd564bee2f98ca35449f689f9da881e0e2bdc8f"
+  "version": "1.7.0",
+  "apk": "micro-golf-1.7.0.apk",
+  "apkUrl": "https://maximoseo.github.io/maximo-android-downloads/micro-golf/micro-golf-1.7.0.apk",
+  "size": 26657308,
+  "sizeBytes": 26657308,
+  "sha256": "795c97ccc0c12f8b692e86907f3d37a963f2c3b7e493ff89615f25925627f955"
 }
