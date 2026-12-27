@@ -1,14 +1,14 @@
 {
-  "versionName": "1.7.0",
-  "versionCode": 13,
+  "versionName": "1.8.0",
+  "versionCode": 14,
   "packageName": "com.maximoarcade.microgolf",
   "signerSha256": "58620fc9c98817dc9fcb3d8ee3ed2a175971e77e6fc59ccac02f96e719290f3d",
-  "notes": "Brass bumpers, turbo strips, sloped greens & sliding gates, on-HUD Soft Putter & Retry controls, redesigned Clubhouse menu & 3D beveled table graphics.",
+  "notes": "Daily Putt with streak + one-tap Mulligan, Ball Locker (5 star-unlocked skins), Stats & 7 Trophies, separate Music/SFX, Reduce Motion, Casual/Standard/Pro difficulty, Course Complete card, hand-painted tabletop turf, richer landmarks, fixed gate rail and Nunito type.",
   "game": "micro-golf",
-  "version": "1.7.0",
-  "apk": "micro-golf-1.7.0.apk",
-  "apkUrl": "https://maximoseo.github.io/maximo-android-downloads/micro-golf/micro-golf-1.7.0.apk",
-  "size": 26657308,
-  "sizeBytes": 26657308,
-  "sha256": "795c97ccc0c12f8b692e86907f3d37a963f2c3b7e493ff89615f25925627f955"
+  "version": "1.8.0",
+  "apk": "micro-golf-1.8.0.apk",
+  "apkUrl": "https://apk-download.maximo-seo.ai/micro-golf/micro-golf-1.8.0.apk",
+  "size": 26965360,
+  "sizeBytes": 26965360,
+  "sha256": "881af956a7c7e86b281cc24bd27f9138c725e5674c4ba35ed9a5224edf7bc665"
 }
